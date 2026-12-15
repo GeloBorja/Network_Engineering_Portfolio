@@ -1,7 +1,7 @@
 # Network Infrastructure Design for a 40-Employee Sales Company on Cisco Packet Tracer
 ## Project Overview
 ABC Sales Corporation is planning to establish a new small sales company with a total of 40 employees, distributed across 4 departments: Sales, Administrative, Information Technology (IT), and Human Resources (HR).
-The company have no existing network infrastructure and the Network Engineer must build from the ground up.
+The company have no existing network infrastructure so the Network Engineer is required to build from the ground up.
 
 ### Employee Distribution
 The company's workforce is distributed across the following departments and positions:
