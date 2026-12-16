@@ -31,6 +31,21 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 ### Office Layout and Facilities
 The company is renting a facility that consists of 12 designated rooms and areas, which is organized as follows:
 <p align="center">
-  <img src="./office_layout.png" alt="Office Layout" width="1200">
+  <img src="./Office_Layout.png" alt="Office Layout" width="1200">
 </p>
 
+### Subnetting Scheme
+| VLAN ID | Subnet Name | Network | Usable Host Range | Gateway |
+|---|---|---|---|---|
+| 10 | EMPLOYEE_WIFI | 192.168.1.0/26 | .1 - .62 | 192.168.1.1 |
+| 20 | GUEST_WIFI | 192.168.1.64/26 | .65 - .126 | 192.168.1.65 |
+| 30 | VOICE | 192.168.1.128/27 | .129 - .190 | 192.168.1.129 |
+| 40 | SALES | 192.168.1.192/27 | .193 - .222 | 192.168.1.193 |
+| 50 | IT | 192.168.1.224/28 | .225 - .238 | 192.168.1.225 |
+| 60 | ADMIN | 192.168.1.240/28 | .241 - .254 | 192.168.1.241 |
+| 70 | MANAGEMENT | 192.168.2.0/28 | .1 - .14 | 192.168.2.1 |
+| 80 | SERVERS | 192.168.2.16/29 | .17 - .22 | 192.168.2.17 |
+| 90 | HR | 192.168.2.24/29 | .25 - .30 | 192.168.2.25 |
+| 100 | RECEPTION | 192.168.2.32/29 | .33 - .38 | 192.168.2.33 |
+| 110 | CONFERENCE | 192.168.2.40/29 | .41 - .46 | 192.168.2.41 |
+| 120 | EXECUTIVE | 192.168.2.48/29 | .49 - .54 | 192.168.2.49 |
