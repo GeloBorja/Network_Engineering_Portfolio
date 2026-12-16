@@ -21,7 +21,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Link Aggregation & Redundancy | EtherChannel(PAgP) | Combines multiple physical links to increase bandwidth and provide link redundancy. |
 | WAN Connectivity & Authentication | PPPoE, CHAP | Supports ISP connectivity through PPPoE using CHAP for authentication | 
 | Network Services | DHCP, FTP, NTP | Provides automatic IP addressing, file transfer, and time synchronization. |
-| Network Security | Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
+| Network Security | ACLs, Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
 | Loop Prevention | STP, Root Guard, Loop Guard | Prevents L2 loops and protects the spanning tree from unintended change. |
 | STP Optimization & Protection | PortFast, BPDU Guard | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
 | Remote Management | SSH | Enables secure remote configurations. | 
