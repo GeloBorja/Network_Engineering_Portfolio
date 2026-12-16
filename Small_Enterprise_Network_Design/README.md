@@ -14,3 +14,6 @@ The company's workforce is distributed across the following departments and posi
   
 ### Office Layout and Facilities
 The company is renting a facility that consists of 12 designated rooms and areas, which is organized as follows:
+<p align="center">
+  <img src"./office_layout.png" alt="Office Layout" width="800">
+</p>
