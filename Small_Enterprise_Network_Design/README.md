@@ -16,7 +16,7 @@ The company's workforce is distributed across the following departments and posi
 The network infrastructure was designed and implemented using Cisco Packet Tracer, incorporating the following technologies and features:
 | Category | Technologies/Features | Purpose |
 |---|---|---|
-| Network Segmentation | VLANs, Inter-VLAN Routing | Separates departments and enables communication between VLANs. |
+| Network Segmentation | VLANs, Inter-VLAN Routing | Virtually separates departments and enables communication between VLANs. |
 | Network Redundancy | HSRP, ISP Dual Homing | Provides gateway and Internet connectivity redundancy. |
 | Link Aggregation & Redundancy | EtherChannel(PAgP) | Combines multiple physical links to increase bandwidth and provide link redundancy. |
 | WAN Connectivity & Authentication | PPPoE, CHAP | Supports ISP connectivity through PPPoE using CHAP for authentication | 
