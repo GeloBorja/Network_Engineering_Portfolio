@@ -25,7 +25,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Loop Prevention | STP, Root Guard, Loop Guard | Prevents L2 loops and protects the spanning tree from unintended change. |
 | STP Optimization & Protection | PortFast, BPDU Guard | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
 | Remote Management | SSH | Enables secure remote configurations. | 
-| Network Address Translation | NAT | Translates private IP addresses to private for external network communication. |
+| Network Address Translation | NAT | Translates private IP addresses to public for external network communication. |
 
 
 ### Office Layout and Facilities
