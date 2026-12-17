@@ -55,3 +55,8 @@ The company is renting a facility that consists of 12 designated rooms and areas
 <p align="center">
   <img src="./Enterprise_Network_Topology.png" alt="Network Topology" width="1200">
 </p>
+
+### Port Assignment Scheme
+## SRV_ASW_01 
+|---|---|---|---|
+| Local Port | Connected Device | Remote Port | VLAN | Purpose |
