@@ -50,6 +50,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 110 | CONFERENCE | 192.168.2.40/29 | .41 - .46 | 192.168.2.41 |
 | 120 | EXECUTIVE | 192.168.2.48/29 | .49 - .54 | 192.168.2.49 |
 
+
 ### Network Topology
 <p align="center">
   <img src="./Enterprise_Network_Topology.png" alt="Network Topology" width="1200">
