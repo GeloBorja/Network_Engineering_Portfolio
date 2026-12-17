@@ -1,11 +1,11 @@
 # Network Infrastructure Design for a Small Sales Company on Cisco Packet Tracer
 ## Project Overview
-ABC Sales Corporation is planning to establish a new small sales company with a total of 33 employees, distributed across 4 departments: Sales, Administrative, Information Technology (IT), and Human Resources (HR).
+ABC Sales Corporation is planning to establish a new small sales company with a total of 31 employees, distributed across 4 departments: Sales, Administrative, Information Technology (IT), and Human Resources (HR).
 The company have no existing network infrastructure so the Network Engineer is required to build it from the ground up.
 
 ### Employee Distribution
 The company's workforce is distributed across the following departments and positions:
-- Sales Department: 18 Employees
+- Sales Department: 16 Employees
 - IT Department: 5 Employees
 - Administrative Department: 4 Employees
 - HR Department: 4 Employees
@@ -19,7 +19,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Network Segmentation | VLANs, Inter-VLAN Routing | Virtually separates departments and enables communication between VLANs. |
 | Network Redundancy | HSRP, ISP Dual Homing | Provides gateway and Internet connectivity redundancy. |
 | Link Aggregation & Redundancy | EtherChannel(PAgP) | Combines multiple physical links to increase bandwidth and provide link redundancy. |
-| WAN Connectivity & Authentication | PPPoE, CHAP | Supports ISP connectivity through PPPoE using CHAP for authentication | 
+| WAN Connectivity & Authentication | PPPoE, CHAP | Supports ISP connectivity through PPPoE using CHAP for authentication. | 
 | Network Services | DHCP, DNS, FTP, NTP | Provides automatic IP addressing, domain name resolution, file transfer, and time synchronization. |
 | Network Security | ACLs, Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
 | Loop Prevention | STP, Root Guard, Loop Guard | Prevents L2 loops and protects the spanning tree from unintended change. |
@@ -49,3 +49,8 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 100 | RECEPTION | 192.168.2.32/29 | .33 - .38 | 192.168.2.33 |
 | 110 | CONFERENCE | 192.168.2.40/29 | .41 - .46 | 192.168.2.41 |
 | 120 | EXECUTIVE | 192.168.2.48/29 | .49 - .54 | 192.168.2.49 |
+
+### Network Topology
+<p align="center">
+  <img src="./Enter.png" alt="Office Layout" width="1200">
+</p>
