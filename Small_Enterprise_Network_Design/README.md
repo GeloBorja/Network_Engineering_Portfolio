@@ -61,4 +61,17 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_01 
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
+| G0/1 | SRV-DSW-01 | G1/0/5 | TRUNK | EtherChannel Gateway for VLAN 10, 20, 30, 40, 60, 70 |
+| G0/2 | SRV-DSW-01 | G1/0/6 | TRUNK | EtherChannel Gateway for VLAN 10, 20, 30, 40, 60, 70 |
+| FA0/1 - FA0/16 | SALES PCs & IP Phones 01 - 15 | FA0/0, SWITCH | DATA - 40, VOICE - 30 | Access ports for the SALES PCs & IPPs |
+| FA0/17 | IT_PRN_01 | FA0/0 | 30 | Access port for the IT printer. |
+| FA0/18 - FA0/21 | ADMINISTRATIVE PCs & IP Phones 01 - 04 | FA0/0, SWITCH | DATA - 60, VOICE - 30 | Access ports for the ADMIN PCs & IPPs |
+| FA0/22 | AD-PRN-01 | FA0/0 | 60 | Access port for the ADMIN printer. |
+| FA0/23 | HA-AP-01 | PORT 0 | 10 | Access port for the GUEST-WIFI Hallway AP. |
+| FA0/24 | HA-AP-02 | PORT 0 | 20 | Access port for the EMPLOYEE-WIFI Hallway AP. |
+
+### SRV_ASW_02
+| Local Port | Connected Device | Remote Port | VLAN | Purpose |
+|---|---|---|---|---|
+
 
