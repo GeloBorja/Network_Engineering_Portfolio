@@ -65,7 +65,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 1 of EtherChannel Group 1, a Gateway for VLAN  10, 20, 30, 40, 50, 70. |
 | G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 2 EtherChannel Group 1, a Gateway for VLAN  10, 20, 30, 40, 50, 70. |
 | F0/1 - F0/16 | SALES PCs & IP Phones (01 - 16) | F0/0, SWITCH | DATA = 40, VOICE = 30 | Access ports for the SALES PCs & IPPs. |
-| F0/17 | IT_PRN_01 | F0/0 | 30 | Access port for the IT printer. |
+| F0/17 | SA_PRN_01 | F0/0 | 30 | Access port for the SALES printer. |
 | F0/18 - F0/21 | ADMINISTRATIVE PCs & IP Phones (01 - 04) | FA0/0, SWITCH | DATA = 60, VOICE = 30 | Access ports for the ADMIN PCs & IPPs. |
 | F0/22 | AD_PRN_01 | F0/0 | 60 | Access port for the ADMIN printer. |
 | F0/23 | HA_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Hallway AP. |
