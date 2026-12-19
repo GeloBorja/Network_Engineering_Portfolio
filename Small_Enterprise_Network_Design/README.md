@@ -89,7 +89,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | F0/18 | REC_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Reception Area AP. |
 | F0/19 | CONF_PC_01 | F0/0 | 110 | Access port for the Conference Room PC. |
 | F0/20 | CONF_STV_01 | F0/0 | 110 | Access port for the Conference Room Smart TV. |
-| F0/21 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | Access port for the Company Head PC and IPP. |
+| F0/21 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | 120 | Access port for the Company Head PC and IPP. |
 | F0/22 | SA/AD_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Sales and Admin Area AP. | 
 | F0/22 | SA/AD_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Sales and Admin Area AP. | 
 
