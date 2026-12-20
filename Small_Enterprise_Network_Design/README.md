@@ -22,7 +22,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Dynamic Routing | OSPF | Automatic routing information exchange and adaptation to network topology changes. | 
 | Network Services | DHCP, DNS, FTP, NTP | Provides automatic IP addressing, domain name resolution, file transfer, and time synchronization. |
 | Network Security | ACLs, Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
-| Loop Prevention | STP, Root Guard, Loop Guard | Prevents L2 loops and protects the spanning tree from unintended change. |
+| Loop Prevention | STP | Prevents L2 loops. |
 | STP Optimization & Protection | PortFast, BPDU Guard | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
 | Remote Management | SSH | Enables secure remote configuration. | 
 | Network Address Translation | NAT | Translates private IP addresses to public for external network communication. |
