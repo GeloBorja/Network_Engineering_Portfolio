@@ -91,14 +91,14 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | F0/14 | SRV_FILE_01 | F0/0 | 80 | Access port for the File server. |
 | F0/15 | REC_PC_01 & REC_IPP_01 | F0/0 | DATA = 100, VOICE = 30 | Access port for the Receptionist PC & IPP. |
 | F0/16 | REC_STV_01 | F0/0 | 100 | Access ports for the Reception Area Smart TV 1. |
-| F0/16 | REC_STV_02 | F0/0 | 100 | Access ports for the Reception Area Smart TV 2. |
-| F0/17 | REC_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Reception Area AP. |
-| F0/18 | REC_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Reception Area AP. |
-| F0/19 | CONF_PC_01 | F0/0 | 110 | Access port for the Conference Room PC. |
-| F0/20 | CONF_STV_01 | F0/0 | 110 | Access port for the Conference Room Smart TV. |
-| F0/21 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | DATA = 120, VOICE = 30 | Access port for the Company Head PC and IPP. |
-| F0/22 | SA/AD_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Sales and Admin Area AP. | 
-| F0/22 | SA/AD_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Sales and Admin Area AP. | 
+| F0/17 | REC_STV_02 | F0/0 | 100 | Access ports for the Reception Area Smart TV 2. |
+| F0/18 | REC_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Reception Area AP. |
+| F0/19 | REC_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Reception Area AP. |
+| F0/20 | CONF_PC_01 | F0/0 | 110 | Access port for the Conference Room PC. |
+| F0/21 | CONF_STV_01 | F0/0 | 110 | Access port for the Conference Room Smart TV. |
+| F0/22 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | DATA = 120, VOICE = 30 | Access port for the Company Head PC and IPP. |
+| F0/23 | SA/AD_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Sales and Admin Area AP. | 
+| F0/24 | SA/AD_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Sales and Admin Area AP. | 
 
 ### SRV_DSW_01 (Server Room - Distribution Switch 1)
 | Local Port | Connected Device | Remote Port | IPv4 Address |VLAN | Purpose |
