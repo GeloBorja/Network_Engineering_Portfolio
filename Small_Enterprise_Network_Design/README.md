@@ -19,7 +19,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Network Segmentation | VLANs, Inter-VLAN Routing | Virtually separates departments and enables communication between VLANs. |
 | Network Redundancy | HSRP, ISP Dual Homing | Provides gateway and Internet connectivity redundancy. |
 | Link Aggregation & Redundancy | EtherChannel(PAgP) | Combines multiple physical links to increase bandwidth and provide link redundancy. |
-| WAN Connectivity & Authentication | PPPoE, CHAP | Supports ISP connectivity through PPPoE using CHAP for authentication. | 
+| Dynamic Routing | OSPF | Automatic routing information exchange and adaptation to network topology changes. | 
 | Network Services | DHCP, DNS, FTP, NTP | Provides automatic IP addressing, domain name resolution, file transfer, and time synchronization. |
 | Network Security | ACLs, Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
 | Loop Prevention | STP, Root Guard, Loop Guard | Prevents L2 loops and protects the spanning tree from unintended change. |
@@ -49,7 +49,12 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 100 | RECEPTION | 192.168.2.32/29 | 192.168.2.33 - 192.168.2.38 | 192.168.2.33 |
 | 110 | CONFERENCE | 192.168.2.40/29 | 192.168.2.41 - 192.168.2.46 | 192.168.2.41 |
 | 120 | EXECUTIVE | 192.168.2.48/29 | 192.168.2.49 - 192.168.2.54 | 192.168.2.49 |
-| 130 | TRANSPORT | 
+| 130 | TRANSPORT | 192.168.2.56/29 | 192.168.2.57 - 192.168.2.62 | 192.168.2.57 |
+|  -  |     -     | 192.168.2.64/30 | 192.168.2.65 - 192.168.2.66 |      -      |
+|  -  |     -     | 192.168.2.68/30 | 192.168.2.69 - 192.168.2.70 |      -      |
+|  -  |     -     | 192.168.2.72/30 | 192.168.2.73 - 192.168.2.74 |      -      |
+|  -  |     -     | 192.168.2.76/30 | 192.168.2.77 - 192.168.2.78 |      -      |
+|  -  |     -     | 192.168.2.80/30 | 192.168.2.81 - 192.168.2.82 |      -      |
 
 
 ### Network Topology
@@ -62,8 +67,9 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_01 (Server Room - Access Switch 1)
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
-| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 1 of EtherChannel Group 1, a Gateway for VLAN  10, 20, 30, 40, 50, 70. |
-| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 2 EtherChannel Group 1, a Gateway for VLAN  10, 20, 30, 40, 50, 70. |
+| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
+| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Uses LACP Passive. |
 | F0/1 - F0/16 | SALES PCs & IP Phones (01 - 16) | F0/0, SWITCH | DATA = 40, VOICE = 30 | Access ports for the SALES PCs & IPPs. |
 | F0/17 | SA_PRN_01 | F0/0 | 30 | Access port for the SALES printer. |
 | F0/18 - F0/21 | ADMINISTRATIVE PCs & IP Phones (01 - 04) | FA0/0, SWITCH | DATA = 60, VOICE = 30 | Access ports for the ADMIN PCs & IPPs. |
@@ -74,8 +80,9 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_02 (Server Room - Access Switch 2)
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
-| G0/1 | SRV_DSW_02 | G1/0/7 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Link 1 of EtherChannel Group 2, a Gateway for VLAN 10, 20, 30, 50, 70, 80, 90, 100, 110. |
-| G0/2 | SRV_DSW_02 | G1/0/8 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Link 2 of EtherChannel Group 2, a Gateway for VLAN 10, 20, 30, 50, 70, 80, 90, 100, 110. |
+| G0/1 | SRV_DSW_02 | G1/0/7 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
+| G0/2 | SRV_DSW_02 | G1/0/8 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Uses LACP Passive. |
 | F0/1 - F0/5 | IT PCs & IP Phones (01 - 06) | F0/0, SWITCH | DATA =  50, VOICE = 30 | Access ports for the IT PCs & IPPs. |
 | F0/6 | IT_PRN_01 | F0/0 | 50 | Access port for the IT printer. |
 | F0/7 - F0/11 | HR PCs & IP Phones (01 - 04) | F0/0, SWITCH | 90 | Access ports for the HR PCs & IPPs. |
@@ -96,34 +103,39 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_DSW_01 (Server Room - Distribution Switch 1)
 | Local Port | Connected Device | Remote Port | IPv4 Address |VLAN | Purpose |
 |---|---|---|---|---|---|
-| G1/0/1 | SRV_RTR_01 | G0/1 | NOT YET | NOT A SWITCHPORT | Link 1 of EtherChannel Group 3 to Router 1. |
-| G1/0/2 | SRV_RTR_01 | G0/2 | NOT YET | NOT A SWITCHPORT | Link 2 of EtherChannel Group 3 to Router 1. |
-| G1/0/3 | SRV_RTR_02 | G0/1 | NOT YET | NOT A SWITCHPORT | Link 1 of EtherChannel Group 4 to Router 2. | 
-| G1/0/4 | SRV_RTR_02 | G0/2 | NOT YET | NOT A SWITCHPORT | Link 2 of EtherChannel Group 4 to Router 2. | 
-| G1/0/5 | SRV_ASW_01 | G0/1 | NOT YET | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 1 of EtherChannel Group 1 to Access Switch 1. |
-| G1/0/6 | SRV_ASW_01 | G0/2 | NOT YET | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Link 2 of EtherChannel Group 1 to Access Switch 1. |
-| G1/0/7 | SRV_ASW_02 | G0/1 | NOT YET | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Link 1 of EtherChannel Group 2 to Access Switch 2. |
-| G1/0/8 | SRV_ASW_02 | G0/2 | NOT YET | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Link 2 of EtherChannel Group 2 to Access Switch 2.  |
-| SVI Vlan10 | None | None | NOT YET | 10 | Virtual Gateway for VLAN 10. |
-| SVI Vlan20 | None | None | NOT YET | 20 | Virtual Gateway for VLAN 20. |
-| SVI Vlan30 | None | None | NOT YET | 30 | Virtual Gateway for VLAN 30. |
-| SVI Vlan40 | None | None | NOT YET | 40 | Virtual Gateway for VLAN 40. |
-| SVI Vlan50 | None | None | NOT YET | 50 | Virtual Gateway for VLAN 50. |
-| SVI Vlan60 | None | None | NOT YET | 60 | Virtual Gateway for VLAN 60. |
-| SVI Vlan70 | None | None | NOT YET | 70 | Virtual Gateway for VLAN 70. |
-| SVI Vlan80 | None | None | NOT YET | 80 | Virtual Gateway for VLAN 80. |
-| SVI Vlan90 | None | None | NOT YET | 90 | Virtual Gateway for VLAN 90. |
-| SVI Vlan100 | None | None | NOT YET | 100 | Virtual Gateway for VLAN 100. |
-| SVI Vlan110 | None | None | NOT YET | 110 | Virtual Gateway for VLAN 110. |
-| SVI Vlan120 | None | None | NOT YET | 120 | Virtual Gateway for VLAN 120.|
+| G1/0/1 | SRV_RTR_01 | G1/0/1 | Switchport | 130 | Link to the active router of HSRP Group 0.|
+| G1/0/2 | SRV_RTR_02 | G1/0/2 | Switchport | 130 | Link to the standby router of HSRP Group 0. |
+| G1/0/5 | SRV_ASW_01 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
+| G1/0/6 | SRV_ASW_01 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
+| G1/0/7 | SRV_ASW_02 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 2. |
+| G1/0/8 | SRV_ASW_02 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 2. |
+| Port-Channel 1 | SRV_ASW_01 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Uses LACP Active. |
+| Port-Channel 2 | SRV_ASW_02 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Uses LACP Active. |
+| SVI Vlan10 | - | - | 192.168.1.1 | 10 | Virtual Gateway for VLAN 10. |
+| SVI Vlan20 | - | - | 192.168.1.65 | 20 | Virtual Gateway for VLAN 20. |
+| SVI Vlan30 | - | - | 192.168.1.129 | 30 | Virtual Gateway for VLAN 30. |
+| SVI Vlan40 | - | - | 192.168.1.193 | 40 | Virtual Gateway for VLAN 40. |
+| SVI Vlan50 | - | - | 192.168.1.225 | 50 | Virtual Gateway for VLAN 50. |
+| SVI Vlan60 | - | - | 192.168.1.241 | 60 | Virtual Gateway for VLAN 60. |
+| SVI Vlan70 | - | - | 192.168.2.1 | 70 | Virtual Gateway for VLAN 70. |
+| SVI Vlan80 | - | - | 192.168.2.17 | 80 | Virtual Gateway for VLAN 80. |
+| SVI Vlan90 | - | - | 192.168.2.25 | 90 | Virtual Gateway for VLAN 90. |
+| SVI Vlan100 | - | - | 192.168.2.33 | 100 | Virtual Gateway for VLAN 100. |
+| SVI Vlan110 | - | - | 192.168.2.41 | 110 | Virtual Gateway for VLAN 110. |
+| SVI Vlan120 | - | - | 192.168.2.49 | 120 | Virtual Gateway for VLAN 120.|
+| SVI Vlan130 | - | - | 192.168.2.57 | 120 | Virtual Gateway for VLAN 120.|
 
 ### SRV_RTR_01 (Server Room - Router 1)
 | Local Port | Connected Device | Remote Port | IPv4 Address | Purpose |
 |---|---|---|---|---|
+| G0/0 | SRV_ONT_01 | F0/0 | 192.168.2.65 | Connects to the Globe DSL Modem/ONT. |
+| G0/1 | SRV_DSW_01 | G1/0/1 | 192.168.2.58 | Connects to Distribution Switch 01, preferred Active Router for HSRP Group 0. |
 
 ### SRV_RTR_02 (Server Room - Router 2)
 | Local Port | Connected Device | Remote Port | IPv4 Address | Purpose |
 |---|---|---|---|---|
+| G0/0 | SRV_ONT_02 | F0/0 | 192.168.2.69 | Connects to the Converge DSL Modem/ONT. |
+| G0/1 | SRV_DSW_01 | G1/0/2 | 192.168.2.59 | Connects to Distribution Switch 01, preferred Standby Router for HSRP Group 0. |
 
 ### Logical Topology
 <p align="center">
