@@ -123,7 +123,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | SVI Vlan100 | - | - | 192.168.2.33 | 100 | Virtual Gateway for VLAN 100. |
 | SVI Vlan110 | - | - | 192.168.2.41 | 110 | Virtual Gateway for VLAN 110. |
 | SVI Vlan120 | - | - | 192.168.2.49 | 120 | Virtual Gateway for VLAN 120.|
-| SVI Vlan130 | - | - | 192.168.2.57 | 120 | Virtual Gateway for VLAN 120.|
+| SVI Vlan130 | - | - | 192.168.2.57 | 120 | Virtual Gateway for VLAN 130.|
 
 ### SRV_RTR_01 (Server Room - Router 1)
 | Local Port | Connected Device | Remote Port | IPv4 Address | Purpose |
