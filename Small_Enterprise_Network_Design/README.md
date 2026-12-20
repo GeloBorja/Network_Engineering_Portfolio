@@ -67,9 +67,9 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_01 (Server Room - Access Switch 1)
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
-| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
-| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
-| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Uses LACP Passive. |
+| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
+| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Uses LACP Passive. |
 | F0/1 - F0/16 | SALES PCs & IP Phones (01 - 16) | F0/0, SWITCH | DATA = 40, VOICE = 30 | Access ports for the SALES PCs & IPPs. |
 | F0/17 | SA_PRN_01 | F0/0 | 30 | Access port for the SALES printer. |
 | F0/18 - F0/21 | ADMINISTRATIVE PCs & IP Phones (01 - 04) | FA0/0, SWITCH | DATA = 60, VOICE = 30 | Access ports for the ADMIN PCs & IPPs. |
