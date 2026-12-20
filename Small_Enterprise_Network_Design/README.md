@@ -125,6 +125,11 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | Local Port | Connected Device | Remote Port | IPv4 Address | Purpose |
 |---|---|---|---|---|
 
+### Logical Topology
+<p align="center">
+  <img src="./Logical_Topology.png" alt="Network Topology" width="1200">
+</p>
+
 
 
 
