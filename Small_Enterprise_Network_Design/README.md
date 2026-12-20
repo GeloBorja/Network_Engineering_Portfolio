@@ -12,7 +12,7 @@ The company's workforce is distributed across the following departments and posi
 - Company Head: 1 Employee
 - Receptionist: 1 Employee
 
-### Technologies and Features
+## Technologies and Features
 The network infrastructure was designed and implemented using Cisco Packet Tracer, incorporating the following technologies and features:
 | Category | Technologies/Features | Purpose |
 |---|---|---|
@@ -28,13 +28,13 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Network Address Translation | NAT | Translates private IP addresses to public for external network communication. |
 
 
-### Office Layout and Facilities
+## Office Layout and Facilities
 The company is renting a facility that consists of 12 designated rooms and areas, which is organized as follows:
 <p align="center">
   <img src="./Office_Layout.png" alt="Office Layout" width="1200">
 </p>
 
-### Subnetting Scheme
+## Subnetting Scheme
 | VLAN ID | Subnet Name | Network | Usable Host Range | Gateway |
 |---|---|---|---|---|
 | 10 | EMPLOYEE_WIFI | 192.168.1.0/26 | 192.168.1.1 - 192.168.1.62 | 192.168.1.1 |
@@ -57,7 +57,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 |  -  |     -     | 192.168.2.80/30 | 192.168.2.81 - 192.168.2.82 |      -      |
 
 
-### Network Topology
+## Network Topology
 <p align="center">
   <img src="./Enterprise_Network_Topology.png" alt="Network Topology" width="1200">
 </p>
@@ -137,7 +137,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | G0/0 | SRV_ONT_02 | F0/0 | 192.168.2.69 | Connects to the Converge DSL Modem/ONT. |
 | G0/1 | SRV_DSW_01 | G1/0/2 | 192.168.2.59 | Connects to Distribution Switch 01, preferred Standby Router for HSRP Group 0. |
 
-### Logical Topology
+## Logical Topology
 <p align="center">
   <img src="./Logical_Topology.png" alt="Network Topology" width=100%>
 </p>
