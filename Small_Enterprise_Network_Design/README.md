@@ -127,7 +127,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 
 ### Logical Topology
 <p align="center">
-  <img src="./Logical_Topology.png" alt="Network Topology" width=65%>
+  <img src="./Logical_Topology.png" alt="Network Topology" width=100%>
 </p>
 
 
