@@ -85,18 +85,18 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Uses LACP Passive. |
 | F0/1 - F0/5 | IT PCs & IP Phones (01 - 06) | F0/0, SWITCH | DATA =  50, VOICE = 30 | Access ports for the IT PCs & IPPs. |
 | F0/6 | IT_PRN_01 | F0/0 | 50 | Access port for the IT printer. |
-| F0/7 - F0/11 | HR PCs & IP Phones (01 - 04) | F0/0, SWITCH | 90 | Access ports for the HR PCs & IPPs. |
+| F0/7 - F0/11 | HR PCs & IP Phones (01 - 04) | F0/0, SWITCH | DATA = 90, VOICE = 30 | Access ports for the HR PCs & IPPs. |
 | F0/12 | HR_PRN_01 | F0/0 | 90 | Access port for the HR printer. |
 | F0/13 | SRV_DHCP/DNS/NTP_01 | F0/0 | 80 | Access port for the DHCP/DNS/NTP server. |
 | F0/14 | SRV_FILE_01 | F0/0 | 80 | Access port for the File server. |
-| F0/15 | REC_PC_01 & REC_IPP_01 | F0/0 | 100 | Access port for the Receptionist PC & IPP. |
+| F0/15 | REC_PC_01 & REC_IPP_01 | F0/0 | DATA = 100, VOICE = 30 | Access port for the Receptionist PC & IPP. |
 | F0/16 | REC_STV_01 | F0/0 | 100 | Access ports for the Reception Area Smart TV 1. |
 | F0/16 | REC_STV_02 | F0/0 | 100 | Access ports for the Reception Area Smart TV 2. |
 | F0/17 | REC_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Reception Area AP. |
 | F0/18 | REC_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Reception Area AP. |
 | F0/19 | CONF_PC_01 | F0/0 | 110 | Access port for the Conference Room PC. |
 | F0/20 | CONF_STV_01 | F0/0 | 110 | Access port for the Conference Room Smart TV. |
-| F0/21 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | 120 | Access port for the Company Head PC and IPP. |
+| F0/21 | EXEC_PC_01 & EXEC_IPP_01 | F0/0 | DATA = 120, VOICE = 30 | Access port for the Company Head PC and IPP. |
 | F0/22 | SA/AD_AP_01 | PORT 0 | 10 | Access port for the GUEST_WIFI Sales and Admin Area AP. | 
 | F0/22 | SA/AD_AP_02 | PORT 0 | 20 | Access port for the EMPLOYEE_WIFI Sales and Admin Area AP. | 
 
