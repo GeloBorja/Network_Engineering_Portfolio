@@ -58,7 +58,6 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 10.0.0.4/30 | 10.0.0.5 - 10.0.0.6 | WAN to the CONVERGE ISP. |
 | 10.0.0.8/30 | 10.0.0.9 - 10.0.0.10 | WAN between the GLOBE ISP and TEST Network. |
 | 10.0.0.12/30 | 10.0.0.13 - 10.0.0.14 | WAN between the CONVERGE ISP and TEST Network. |
-| 10.0.0.16/30 | 10.0.0.17 - 10.0.0.18 | LAN of the TEST Network. |
 
 ### **Test Network Addressing Plan** - External test environment.
 | Network | Usable Host Range | Gateway | Description |
