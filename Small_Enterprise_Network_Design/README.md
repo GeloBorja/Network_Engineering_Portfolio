@@ -61,7 +61,8 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 10.0.0.16/30 | 10.0.0.17 - 10.0.0.18 | LAN of the TEST Network. |
 
 ### **Test Network Addressing Plan** - External test environment.
-| Network | Usable Host Range | Gateway |Description |
+| Network | Usable Host Range | Gateway | Description |
+|---|---|---|---|
 | 10.0.0.16/29 | 10.0.0.17 - 10.0.0.22 | 10.0.0.17 | LAN of the TEST Network. |
 
 ## Network Topology
