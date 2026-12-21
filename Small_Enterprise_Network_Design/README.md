@@ -34,7 +34,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
   <img src="./Office_Layout.png" alt="Office Layout" width="1200">
 </p>
 
-## **Subnetting Scheme** - VLANs and internal office networks.
+### **Subnetting Scheme** - VLANs and internal office networks.
 | VLAN ID | Subnet Name | Network | Usable Host Range | Gateway |
 |---|---|---|---|---|
 | 10 | EMPLOYEE_WIFI | 192.168.1.0/26 | 192.168.1.1 - 192.168.1.62 | 192.168.1.1 |
