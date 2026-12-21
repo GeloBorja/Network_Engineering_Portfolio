@@ -23,7 +23,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Network Services | DHCP, DNS, FTP, NTP | Provides automatic IP addressing, domain name resolution, file transfer, and time synchronization. |
 | Network Security | ACLs, Port Security, DHCP Snooping | Protects against unauthorized device access and rogue DHCP servers. |
 | Loop Prevention | STP | Prevents L2 loops. |
-| STP Optimization & Protection | PortFast, BPDU Guard | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
+| STP Optimization & Protection | PortFast, BPDU Guard, BPDU Filter | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
 | Remote Management | SSH | Enables secure remote configuration. | 
 | Network Address Translation | NAT | Translates private IP addresses to public for external network communication. |
 
