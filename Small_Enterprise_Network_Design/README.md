@@ -21,7 +21,7 @@ The network infrastructure was designed and implemented using Cisco Packet Trace
 | Link Aggregation & Redundancy | EtherChannel(LACP) | Combines multiple physical links to increase bandwidth and provide link redundancy. |
 | Dynamic Routing | OSPF | Automatic routing information exchange and adaptation to network topology changes. | 
 | Network Services | DHCP, DNS, FTP, NTP | Provides automatic IP addressing, domain name resolution, file transfer, and time synchronization. |
-| Network Security | ACLs, Port Security, DHCP Snooping, DAI | Protects against unauthorized device access, rogue DHCP servers, and ARP spoofing. |
+| Network Security | ACLs, Port Security, DHCP Snooping | Protects against unauthorized device access and rogue DHCP servers. |
 | Loop Prevention | STP | Prevents L2 loops. |
 | STP Optimization & Protection | PortFast, BPDU Guard | Speed up edge-port connectivity and protection against unwanted BPDU activity. |
 | Remote Management | SSH | Enables secure remote configuration. | 
