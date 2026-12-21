@@ -138,7 +138,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | G0/1 | SRV_DSW_01 | G1/0/2 | 192.168.2.59 | Connects to Distribution Switch 01, preferred Standby Router for HSRP Group 0. |
 
 ## Logical Topology
-End hosts per department have been limited to a maximum of 5 for simplicity.
+End hosts per department have been limited to a maximum of 5 for simplicity. Configuration commands still identical to the original network size.
 <p align="center">
   <img src="./Logical_Topology.png" alt="Network Topology" width=100%>
 </p>
