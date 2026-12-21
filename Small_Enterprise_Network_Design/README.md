@@ -69,7 +69,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 |---|---|---|---|---|
 | G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
 | G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
-| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Uses LACP Passive. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Passive. |
 | F0/1 - F0/16 | SALES PCs & IP Phones (01 - 16) | F0/0, SWITCH | DATA = 40, VOICE = 30 | Access ports for the SALES PCs & IPPs. |
 | F0/17 | SA_PRN_01 | F0/0 | 30 | Access port for the SALES printer. |
 | F0/18 - F0/21 | ADMINISTRATIVE PCs & IP Phones (01 - 04) | FA0/0, SWITCH | DATA = 60, VOICE = 30 | Access ports for the ADMIN PCs & IPPs. |
@@ -82,7 +82,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
 |---|---|---|---|---|
 | G0/1 | SRV_DSW_02 | G1/0/7 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
 | G0/2 | SRV_DSW_02 | G1/0/8 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
-| Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Uses LACP Passive. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Passive. |
 | F0/1 - F0/5 | IT PCs & IP Phones (01 - 06) | F0/0, SWITCH | DATA =  50, VOICE = 30 | Access ports for the IT PCs & IPPs. |
 | F0/6 | IT_PRN_01 | F0/0 | 50 | Access port for the IT printer. |
 | F0/7 - F0/11 | HR PCs & IP Phones (01 - 04) | F0/0, SWITCH | DATA = 90, VOICE = 30 | Access ports for the HR PCs & IPPs. |
