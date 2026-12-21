@@ -34,7 +34,7 @@ The company is renting a facility that consists of 12 designated rooms and areas
   <img src="./Office_Layout.png" alt="Office Layout" width="1200">
 </p>
 
-## Subnetting Scheme
+## **Subnetting Scheme** - VLANs and internal office networks.
 | VLAN ID | Subnet Name | Network | Usable Host Range | Gateway |
 |---|---|---|---|---|
 | 10 | EMPLOYEE_WIFI | 192.168.1.0/26 | 192.168.1.1 - 192.168.1.62 | 192.168.1.1 |
@@ -50,12 +50,19 @@ The company is renting a facility that consists of 12 designated rooms and areas
 | 110 | CONFERENCE | 192.168.2.40/29 | 192.168.2.41 - 192.168.2.46 | 192.168.2.41 |
 | 120 | EXECUTIVE | 192.168.2.48/29 | 192.168.2.49 - 192.168.2.54 | 192.168.2.49 |
 | 130 | TRANSPORT | 192.168.2.56/29 | 192.168.2.57 - 192.168.2.62 | 192.168.2.57 |
-|  -  |     -     | 192.168.2.64/30 | 192.168.2.65 - 192.168.2.66 |      -      |
-|  -  |     -     | 192.168.2.68/30 | 192.168.2.69 - 192.168.2.70 |      -      |
-|  -  |     -     | 192.168.2.72/30 | 192.168.2.73 - 192.168.2.74 |      -      |
-|  -  |     -     | 192.168.2.76/30 | 192.168.2.77 - 192.168.2.78 |      -      |
-|  -  |     -     | 192.168.2.80/30 | 192.168.2.81 - 192.168.2.82 |      -      |
 
+### **WAN Addressing Plan** - ISP-facing connections and WAN links.
+| Network | Usable Host Range | Description |
+|---|---|---|
+| 10.0.0.0/30 | 10.0.0.1 - 10.0.0.2 | WAN to the GLOBE ISP. |
+| 10.0.0.4/30 | 10.0.0.5 - 10.0.0.6 | WAN to the CONVERGE ISP. |
+| 10.0.0.8/30 | 10.0.0.9 - 10.0.0.10 | WAN between the GLOBE ISP and TEST Network. |
+| 10.0.0.12/30 | 10.0.0.13 - 10.0.0.14 | WAN between the CONVERGE ISP and TEST Network. |
+| 10.0.0.16/30 | 10.0.0.17 - 10.0.0.18 | LAN of the TEST Network. |
+
+### **Test Network Addressing Plan** - External test environment.
+| Network | Usable Host Range | Gateway |Description |
+| 10.0.0.16/29 | 10.0.0.17 - 10.0.0.22 | 10.0.0.17 | LAN of the TEST Network. |
 
 ## Network Topology
 <p align="center">
