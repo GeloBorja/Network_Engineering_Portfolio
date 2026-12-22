@@ -74,9 +74,9 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_01 (Server Room - Access Switch 1)
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
-| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
-| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70) | Physical member of Port-Channel 1. |
-| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Passive. |
+| G0/1 | SRV_DSW_01 | G1/0/5 | TRUNK (Allowed: 10, 20, 30, 40, 60, 70) | Physical member of Port-Channel 1. |
+| G0/2 | SRV_DSW_01 | G1/0/6 | TRUNK (Allowed: 10, 20, 30, 40, 60, 70) | Physical member of Port-Channel 1. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 1 | TRUNK (Allowed: 10, 20, 30, 40, 60, 70,) | Uses LACP Passive. |
 | F0/1 - F0/16 | SALES PCs & IP Phones (01 - 16) | F0/0, SWITCH | DATA = 40, VOICE = 30 | Access ports for the SALES PCs & IPPs. |
 | F0/17 | SA_PRN_01 | F0/0 | 30 | Access port for the SALES printer. |
 | F0/18 - F0/21 | ADMINISTRATIVE PCs & IP Phones (01 - 04) | FA0/0, SWITCH | DATA = 60, VOICE = 30 | Access ports for the ADMIN PCs & IPPs. |
@@ -87,9 +87,9 @@ The company is renting a facility that consists of 12 designated rooms and areas
 ### SRV_ASW_02 (Server Room - Access Switch 2)
 | Local Port | Connected Device | Remote Port | VLAN | Purpose |
 |---|---|---|---|---|
-| G0/1 | SRV_DSW_02 | G1/0/7 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
-| G0/2 | SRV_DSW_02 | G1/0/8 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 1. |
-| Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Passive. |
+| G0/1 | SRV_DSW_02 | G1/0/7 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 1. |
+| G0/2 | SRV_DSW_02 | G1/0/8 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 1. |
+| Port-Channel 1 | SRV_DSW_01 | Port-Channel 2 | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110, 120) | Uses LACP Passive. |
 | F0/1 - F0/5 | IT PCs & IP Phones (01 - 06) | F0/0, SWITCH | DATA =  50, VOICE = 30 | Access ports for the IT PCs & IPPs. |
 | F0/6 | IT_PRN_01 | F0/0 | 50 | Access port for the IT printer. |
 | F0/7 - F0/11 | HR PCs & IP Phones (01 - 04) | F0/0, SWITCH | DATA = 90, VOICE = 30 | Access ports for the HR PCs & IPPs. |
@@ -112,12 +112,12 @@ The company is renting a facility that consists of 12 designated rooms and areas
 |---|---|---|---|---|---|
 | G1/0/1 | SRV_RTR_01 | G1/0/1 | Switchport | 130 | Link to the active router of HSRP Group 0.|
 | G1/0/2 | SRV_RTR_02 | G1/0/2 | Switchport | 130 | Link to the standby router of HSRP Group 0. |
-| G1/0/5 | SRV_ASW_01 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
-| G1/0/6 | SRV_ASW_01 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Physical member of Port-Channel 1. |
-| G1/0/7 | SRV_ASW_02 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 2. |
-| G1/0/8 | SRV_ASW_02 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Physical member of Port-Channel 2. |
-| Port-Channel 1 | SRV_ASW_01 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 70) | Uses LACP Active. |
-| Port-Channel 2 | SRV_ASW_02 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 50, 70, 80, 90, 100, 110) | Uses LACP Active. |
+| G1/0/5 | SRV_ASW_01 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 1. |
+| G1/0/6 | SRV_ASW_01 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 1. |
+| G1/0/7 | SRV_ASW_02 | G0/1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 2. |
+| G1/0/8 | SRV_ASW_02 | G0/2 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Physical member of Port-Channel 2. |
+| Port-Channel 1 | SRV_ASW_01 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Active. |
+| Port-Channel 2 | SRV_ASW_02 | Port-Channel 1 | Switchport | TRUNK (Allowed: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120) | Uses LACP Active. |
 | SVI Vlan10 | - | - | 192.168.1.1 | 10 | Virtual Gateway for VLAN 10. |
 | SVI Vlan20 | - | - | 192.168.1.65 | 20 | Virtual Gateway for VLAN 20. |
 | SVI Vlan30 | - | - | 192.168.1.129 | 30 | Virtual Gateway for VLAN 30. |
