@@ -31,7 +31,7 @@
 | Configuration | Details |
 |---|---|
 | Devices | SRV_RTR_01, SRV_RTR_02, SRV_DSW_01, SRV_ASW_01, SRV_ASW_02 |
-| Port | SVI VLAN70, VTY Lines 0 - 15 |
+| Port | VTY Lines 0 - 15 |
 | Direction | inside |
 | Purpose | Only allow members of the IT department remote configuration access. |
 
