@@ -40,3 +40,16 @@
 |---|---|---|
 | 10 | 192.168.1.224/28 | DENY |
 | 20 | ANY | DENY | 
+
+### 4. Standard ACL - PRIV_TO_PUB
+|---|---|
+| Devices | SRV_RTR_01, SRV_RTR_02 |
+| Port | G0/1, G0/1|
+| Direction | inside |
+| Purpose | Translates all of the private IP addresses to the assigned public IP addresses of both ISPs.  |
+
+####   ACL Rules
+| # | Source Network | Action |
+|---|---|---|
+| 10 | 192.168.0.0 /16 | PERMIT |
+| 20 | ANY | DENY | 
