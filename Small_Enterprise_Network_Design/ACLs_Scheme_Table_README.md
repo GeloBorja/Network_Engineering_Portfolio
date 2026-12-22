@@ -14,6 +14,7 @@
 | 30 | ANY | ANY | IP | - | PERMIT | 
 
 ### ACL 02 - BLK_EXT_TO_FILE
+| Configuration | Details |
 |---|---|
 | Device | SRV_RTR_01, SRV_RTR_02 |
 | Port | G0/0, G0/0 |
