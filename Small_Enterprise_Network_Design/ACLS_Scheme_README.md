@@ -42,6 +42,7 @@
 | 20 | ANY | DENY | 
 
 ### 4. Standard ACL - PRIV_TO_PUB
+| Configuration | Details |
 |---|---|
 | Devices | SRV_RTR_01, SRV_RTR_02 |
 | Port | G0/1, G0/1|
