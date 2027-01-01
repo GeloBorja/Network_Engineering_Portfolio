@@ -30,9 +30,9 @@ NexusPoint BPO Solutions is a Philippine-based BPO company with a total of 525 e
 | Davao Branch | 165 | 192.168.8.0/21 | 2046 |
 | Cebu Branch | 165 | 192.168.16.0/21 | 2046 |
 
-## WAN Topology 
+### WAN Topology 
 <p align="center">
-  <img src="./WAN_Topology_Diagram.png" alt="WAN Topology" width="900">
+  <img src="./WAN_Topology_Diagram.png" alt="WAN Topology" width="1024">
 </p>
 
 ### Subnetting Scheme - Quezon City HQ
