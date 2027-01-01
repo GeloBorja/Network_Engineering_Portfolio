@@ -32,7 +32,7 @@ NexusPoint BPO Solutions is a Philippine-based BPO company with a total of 525 e
 
 ### WAN Topology 
 <p align="center">
-  <img src="./WAN_Topology_Diagram.png" alt="WAN Topology" width="1024">
+  <img src="./WAN_Topology.png" alt="WAN Topology" width="1024">
 </p>
 
 ### Subnetting Scheme - Quezon City HQ
