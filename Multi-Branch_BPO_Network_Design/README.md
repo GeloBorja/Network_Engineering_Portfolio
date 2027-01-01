@@ -42,7 +42,8 @@ NexusPoint BPO Solutions is a Philippine-based BPO company with a total of 525 e
 | 16 | HR | 192.168.2.0/27 | 192.168.2.1 - 192.168.2.30 | 192.168.2.1 |
 | 17 | FINANCE | 192.168.2.32/27 | 192.168.2.33 - 192.168.2.46 | 192.168.2.33 |
 | 18 | NET_MANAGEMENT | 192.168.2.64/28 | 192.168.2.65 - 192.168.2.78 | 192.168.2.65 |
-| 19 | TRANSPORT | 192.168.2.80/29 | 192.168.2.81 - 192.168.2.86 | 192.168.2.81 |
+| 19 | SERVERS | 192.168.2.80/28 | 192.168.2.81 - 192.168.2.94 | 192.168.2.81 |
+| 20 | TRANSPORT | 192.168.2.96/29 | 192.168.2.97 - 192.168.2.102 | 192.168.2.97 |
 
 ### Subnetting Scheme - Makati Branch
 | VLAN ID | Subnet Name |	Network	| Usable Host Range	| Gateway |
