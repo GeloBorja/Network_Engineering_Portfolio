@@ -50,6 +50,11 @@ NexusPoint BPO Solutions is a Philippine-based BPO company with a total of 525 e
 | 19 | SERVERS | 192.168.2.80/28 | 192.168.2.81 - 192.168.2.94 | 192.168.2.81 |
 | 20 | TRANSPORT | 192.168.2.96/28 | 192.168.2.97 - 192.168.2.110 | 192.168.2.97 |
 
+### LAN Topology - Quezon City HQ
+<p align="center">
+  <img src="./LAN_Topology_QC.png" alt="LAN Topology QC" width="1024">
+</p>
+
 ### Subnetting Scheme - Makati Branch
 | VLAN ID | Subnet Name |	Network	| Usable Host Range	| Gateway |
 |---|---|---|---|---|
